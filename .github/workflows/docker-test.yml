@@ -29,7 +29,7 @@ jobs:
           - name: "Normal Build"
             enable: false
             value: ""
-    uses: Docker-Collection/reusable-workflows/.github/workflows/docker-build.yml@bb569f6cc8dd515fbc3cb0bda5da01d60e5c07fe # main
+    uses: Docker-Collection/reusable-workflows/.github/workflows/docker-build.yml@86c6ccd4dfa5794c05b63eb33b5b7b017c674573 # main
     with:
       docker_name: "ghcr.io/docker-collection/test"
       publish: false
